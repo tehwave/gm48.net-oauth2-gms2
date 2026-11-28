@@ -1,5 +1,8 @@
 # gm48.net OAuth2 for GameMaker Studio 2
 
+> [!WARNING]
+> **Deprecated.** This package is replaced by [gm48.net for GameMaker](https://github.com/tehwave/gm48-for-gamemaker), one package for GameMaker LTS 2026 with sign-in, achievements, leaderboards and multiplayer. It needs no YoYo Compiler. This repository is archived and no longer maintained.
+
 Utilize official gm48.net OAuth2 account authentication in GameMaker Studio 2
 
 ## Requirements
